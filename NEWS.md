@@ -11,6 +11,8 @@
   * The correction is expected to have the greatest impact in null or weak-signal settings; results may change little when there is strong evidence that at least one exposure should be included
   
   * See [GitHub Issue #43](https://github.com/jenfb/bkmr/issues/43) for additional details
+  
+  * Thank you to Christian Fonseca for identifying this issue. His code and derived data are available on [Zenodo](https://zenodo.org/records/23488608)
 
 * Updated MCMC step for parameter lambda to improve MCMC convergence for probit model
 
