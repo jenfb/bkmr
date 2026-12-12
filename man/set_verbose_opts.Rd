@@ -17,6 +17,8 @@ set_verbose_opts(
 \item{verbose_show_ests}{TRUE or FALSE: flag indicating whether to print out summary statistics of all posterior samples obtained up until this point, for select parameters}
 
 \item{verbose_digits}{Number of digits to be printed to the console}
+
+\item{tot_iter}{Total number of MCMC iterations of the sampler}
 }
 \description{
 Set options for what will be printed to the console when verbose = TRUE in the main kmbayes function

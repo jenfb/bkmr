@@ -5,6 +5,7 @@
 #' @param verbose_freq After this percentage of iterations has been completed the summary of the model fit so far will be printed to the console 
 #' @param verbose_show_ests TRUE or FALSE: flag indicating whether to print out summary statistics of all posterior samples obtained up until this point, for select parameters
 #' @param verbose_digits Number of digits to be printed to the console 
+#' @param tot_iter Total number of MCMC iterations of the sampler
 #'
 #' @export
 #'
