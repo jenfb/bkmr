@@ -6,3 +6,4 @@
 ^.*\.DS_Store
 ^revdep$
 ^CRAN-SUBMISSION$
+^\.github$
