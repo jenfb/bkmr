@@ -63,18 +63,18 @@ system.time(
     {cbind(colMeans(.), apply(., 2, sd))}
 )
 system.time(
-  ests_approx <- ComputePostmeanHnew(fit0, Znew = Znew) %$%
+  ests_approx <- ComputePostmeanHnew(fit0, Znew = Znew, method = "approx") %$%
     cbind(mean = postmean, sd = sqrt(diag(postvar)))
 )
 system.time(
-  ests_approx2 <- ComputePostmeanHnew2(fit0, Znew = Znew) %$%
+  ests_exact <- ComputePostmeanHnew(fit0, Znew = Znew, method = "exact") %$%
     cbind(mean = postmean, sd = sqrt(diag(postvar)))
 )
 
 ests_samp
 ests_samp2
 ests_approx
-ests_approx2
+ests_exact
 
 fit0
 
