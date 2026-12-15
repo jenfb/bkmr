@@ -1,6 +1,6 @@
 Package: bkmr
 Title: Bayesian Kernel Machine Regression
-Version: 0.2.2.9000
+Version: 0.2.3
 Authors@R: c(person("Jennifer F.", "Bobb", 
                   email = "jenniferfederbobb@gmail.com", 
                   role = c("aut", "cre")),
