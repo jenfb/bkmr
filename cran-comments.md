@@ -9,6 +9,7 @@ The release corrects a bug that impacts variable selection.
 * Local: Windows 10 x64, R 4.6.2
 * win-builder, R-devel
 * R-hub, linux, R-devel
+* R-hub, macos-arm64, R-devel
 
 ## R CMD check results
 
